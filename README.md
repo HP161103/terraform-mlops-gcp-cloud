@@ -1,6 +1,6 @@
 # Terraform MLOps Infrastructure on GCP
 
-Provisioning production-grade MLOps infrastructure on Google Cloud Platform using Terraform — built for the [MOMENT](https://github.com/jyothssena/moment) literary interpretation pipeline.
+Provisioning production-grade MLOps infrastructure on Google Cloud Platform using Terraform.
 
 > **Course**: DADS 7305 — MLOps  
 > **Author**: Heet Pravinchandra  
@@ -69,9 +69,7 @@ The base lab provisions a single VM and one storage bucket with hardcoded values
 | **Outputs** | None | Surfaces IPs, bucket URLs, Docker repo URL, endpoint IDs |
 | **Best Practices** | Minimal | Input validation, `depends_on`, conditional resources, `.gitignore` |
 
-### Why These Changes Matter for MOMENT
-
-The MOMENT project is an end-to-end ML pipeline that processes literary interpretation data:
+### Why These Changes Matter
 
 - **GCS buckets** mirror the DVC-managed data stages — raw uploads from GCS → TFDV-validated data → trained model weights
 - **Orchestrator VM** is where Dockerized Airflow DAGs run, coordinating data ingestion, bias detection, and preprocessing
@@ -147,15 +145,23 @@ terraform-mlops-gcp/
 ├── terraform.tfvars.example    # Template — copy to terraform.tfvars with your values
 ├── .gitignore                  # Keeps secrets, state files, and .terraform/ out of git
 ├── screenshots/                # Proof of deployment
-│   ├── 01-init.png
-│   ├── 02-plan-create.png
-│   ├── 03-plan-modify.png
-│   ├── 04-apply-complete.png
-│   ├── 05-gcp-buckets.png
-│   ├── 06-gcp-vm.png
-│   ├── 07-gcp-artifact-registry.png
-│   ├── 08-gcp-vertex-ai.png
-│   └── 09-terraform-outputs.png
+│   ├── 1.png
+│   ├── 2.png
+│   ├── 3.png
+│   ├── 4.png
+│   ├── 5.png
+│   ├── 6.png
+│   ├── 7.png
+│   ├── 8.png
+│   ├── 9.png
+│   ├── 10.png
+│   ├── 11.png
+│   ├── 12.png
+│   ├── 13.png
+│   ├── 14.png
+│   ├── 15.png
+│   ├── 16.png
+│   └── 18.png
 ├── modules/
 │   ├── storage/                # GCS buckets for the data pipeline
 │   │   ├── main.tf
