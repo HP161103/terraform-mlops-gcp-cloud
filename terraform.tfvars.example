@@ -1,0 +1,9 @@
+project_id       = "your-project-id"
+region           = "us-central1"
+zone             = "us-central1-a"
+environment      = "dev"
+bucket_suffix    = "your-unique-suffix"
+machine_type     = "e2-medium"
+disk_size_gb     = 30
+enable_vertex_ai = true
+docker_repo_id   = "moment-docker-repo"
