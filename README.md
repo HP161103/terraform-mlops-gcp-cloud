@@ -184,15 +184,14 @@ terraform init
 ```
 Downloads the Google provider plugin and initializes the working directory.
 
-![terraform init](screenshots/01-init.png)
-
 ### 2. Plan — Preview changes
 ```bash
 terraform plan
 ```
 Dry run showing what Terraform will create (`+`), modify (`~`), or destroy (`-`).
 
-![terraform plan](screenshots/02-plan-create.png)
+![terraform plan](screenshots/7.png)
+![terraform plan](screenshots/10.png)
 
 ### 3. Apply — Create infrastructure
 ```bash
@@ -200,12 +199,13 @@ terraform apply
 ```
 Provisions all resources in GCP. Shows real-time progress and final output values.
 
-![terraform apply](screenshots/04-apply-complete.png)
+![terraform apply](screenshots/11.png)
+![terraform apply](screenshots/12.png)
+![terraform apply](screenshots/13.png)
 
 ### 4. Modify — Update in-place
 Changed bucket labels and enabled versioning. Terraform detected the diff and updated only what changed — no destroy/recreate.
 
-![terraform plan modify](screenshots/03-plan-modify.png)
 
 ### 5. Destroy — Tear down everything
 ```bash
@@ -214,20 +214,21 @@ terraform destroy
 Removes all Terraform-managed resources from GCP.
 
 ---
+![terraform apply](screenshots/5.png)
 
 ## GCP Console Verification
 
-### Cloud Storage — 3 pipeline buckets
-![GCP Buckets](screenshots/05-gcp-buckets.png)
+### Cloud Storage — pipeline buckets
+![GCP Buckets](screenshots/15.png)
 
 ### Compute Engine — Orchestrator VM
-![GCP VM](screenshots/06-gcp-vm.png)
+![GCP VM](screenshots/14.png)
 
 ### Artifact Registry — Docker repo
-![Artifact Registry](screenshots/07-gcp-artifact-registry.png)
+![Artifact Registry](screenshots/16.png)
 
 ### Vertex AI — Dataset + Endpoint
-![Vertex AI](screenshots/08-gcp-vertex-ai.png)
+![Vertex AI](screenshots/18.png)
 
 ---
 
