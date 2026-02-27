@@ -1,6 +1,6 @@
 # Terraform MLOps Infrastructure on GCP
 
-Provisioning production-grade MLOps infrastructure on Google Cloud Platform using Terraform — built for the [MOMENT](https://github.com/your-username/moment) literary interpretation pipeline.
+Provisioning production-grade MLOps infrastructure on Google Cloud Platform using Terraform — built for the [MOMENT](https://github.com/jyothssena/moment) literary interpretation pipeline.
 
 > **Course**: DADS 7305 — MLOps  
 > **Author**: Heet Pravinchandra  
@@ -116,7 +116,7 @@ gcloud services enable cloudresourcemanager.googleapis.com --project=YOUR_PROJEC
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/your-username/terraform-mlops-gcp.git
+git clone https://github.com/HP161103/terraform-mlops-gcp.git
 cd terraform-mlops-gcp
 
 # 2. Configure variables
